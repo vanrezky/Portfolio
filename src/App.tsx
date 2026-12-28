@@ -14,6 +14,7 @@ import {
   Menu,
   X
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 const SectionHeader = ({ number, title }: { number: string, title: string }) => (
   <div className="flex items-center space-x-4 mb-8 md:mb-12">
@@ -427,6 +428,7 @@ export default function App() {
         <Projects />
       </main>
       <Footer />
+      <Analytics />
     </div>
   );
 }
